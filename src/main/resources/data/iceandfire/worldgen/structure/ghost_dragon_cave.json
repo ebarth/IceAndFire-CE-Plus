@@ -1,0 +1,6 @@
+{
+  "type": "iceandfire:ghost_dragon_cave",
+  "biomes": "#iceandfire:structure_gen/ghost",
+  "spawn_overrides": {},
+  "step": "underground_structures"
+}
